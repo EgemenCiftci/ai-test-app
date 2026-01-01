@@ -1,0 +1,39 @@
+[debug] [2026-01-01T12:09:50.391Z] ----------------------------------------------------------------------
+[debug] [2026-01-01T12:09:50.394Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\egeme\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-01-01T12:09:50.394Z] CLI Version:   15.1.0
+[debug] [2026-01-01T12:09:50.394Z] Platform:      win32
+[debug] [2026-01-01T12:09:50.394Z] Node Version:  v22.16.0
+[debug] [2026-01-01T12:09:50.394Z] Time:          Thu Jan 01 2026 13:09:50 GMT+0100 (Central European Standard Time)
+[debug] [2026-01-01T12:09:50.394Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\egeme\source\repos\ai-test-app
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-01-01T12:10:03.515Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-01T12:10:03.515Z] > authorizing via signed-in user (egemenciftci@gmail.com)
+[debug] [2026-01-01T12:10:03.516Z] Checked if tokens are valid: true, expires at: 1767272929310
+[debug] [2026-01-01T12:10:03.516Z] Checked if tokens are valid: true, expires at: 1767272929310
+[debug] [2026-01-01T12:10:03.517Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/egemenciftci-d1038 [none]
+[debug] [2026-01-01T12:10:03.997Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/egemenciftci-d1038 403
+[debug] [2026-01-01T12:10:03.997Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/egemenciftci-d1038 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-01-01T12:10:03.998Z] Request to https://firebase.googleapis.com/v1beta1/projects/egemenciftci-d1038 had HTTP Error: 403, The caller does not have permission
+[debug] [2026-01-01T12:10:04.096Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/egemenciftci-d1038 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\egeme\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\egeme\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:322:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project egemenciftci-d1038. Please make sure the project exists and your account has permission to access it.
